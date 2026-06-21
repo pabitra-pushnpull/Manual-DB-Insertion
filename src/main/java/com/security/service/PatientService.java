@@ -21,7 +21,6 @@ public class PatientService {
 	public PatientModel getPatientById(Long id) {
 		
 		PatientModel p1 = patientRepository.findById(id).orElseThrow();
-		
 		PatientModel p2 = patientRepository.findById(id).orElseThrow();
 		
 		System.out.println(p1 == p2);
